@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /submit_feedback.php
+Disallow: /seed_reviews.php
+Disallow: /config.php
+
+Sitemap: ./sitemap.php
